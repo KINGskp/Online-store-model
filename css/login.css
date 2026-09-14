@@ -1,0 +1,505 @@
+/* =========================================
+   FORMULÁRIO FOFO E ROSA
+========================================= */
+
+.form-container{
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 130px 20px 40px;
+
+    background: #fff7fb;
+}
+
+
+/* CARD */
+
+.form-card{
+
+    width: 100%;
+
+    max-width: 480px;
+
+    background: white;
+
+    border-radius: 28px;
+
+    padding: 35px;
+
+    box-shadow: 0 5px 18px rgba(255, 105, 180, 0.15);
+}
+
+
+/* TÍTULO */
+
+.form-card h1{
+
+    color: #ff4fa3;
+
+    font-size: 32px;
+
+    text-align: center;
+
+    margin-bottom: 8px;
+}
+
+
+.form-card h1 i{
+
+    color: #ff8fc7;
+}
+
+
+/* SUBTÍTULO */
+
+.form-sub{
+
+    text-align: center;
+
+    color: #999;
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+/* CAMPOS */
+
+.campo{
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 18px;
+}
+
+
+.campo label{
+
+    color: #ff4fa3;
+
+    font-weight: bold;
+
+    margin-bottom: 7px;
+
+    font-size: 15px;
+}
+
+
+/* INPUT */
+
+.campo input{
+
+    border: 2px solid #ffd6ea;
+
+    border-radius: 15px;
+
+    padding: 13px 15px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+
+    background: #fffafd;
+}
+
+
+.campo input:focus{
+
+    border-color: #ff4fa3;
+}
+
+
+/* DUAS COLUNAS */
+
+.linha-dupla{
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+}
+
+
+/* SENHA */
+
+.input-senha{
+
+    display: flex;
+
+    align-items: center;
+
+    border: 2px solid #ffd6ea;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    background: #fffafd;
+}
+
+
+.input-senha:focus-within{
+
+    border-color: #ff4fa3;
+}
+
+
+.input-senha input{
+
+    flex: 1;
+
+    border: none;
+
+    padding: 13px 15px;
+
+    outline: none;
+
+    background: transparent;
+}
+
+
+.input-senha button{
+
+    border: none;
+
+    background: transparent;
+
+    padding: 0 15px;
+
+    cursor: pointer;
+
+    color: #ff8fc7;
+
+    font-size: 18px;
+}
+
+
+.input-senha button:hover{
+
+    color: #ff4fa3;
+}
+
+
+/* CEP */
+
+.input-cep{
+
+    display: flex;
+
+    align-items: center;
+
+    border: 2px solid #ffd6ea;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    background: #fffafd;
+}
+
+
+.input-cep:focus-within{
+
+    border-color: #ff4fa3;
+}
+
+
+.input-cep input{
+
+    flex: 1;
+
+    border: none;
+
+    padding: 13px 15px;
+
+    outline: none;
+
+    background: transparent;
+}
+
+
+.input-cep button{
+
+    border: none;
+
+    background: #ffb6d9;
+
+    color: white;
+
+    padding: 13px 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.input-cep button:hover{
+
+    background: #ff4fa3;
+}
+
+
+/* ERRO */
+
+.erro{
+
+    color: #ff1493;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* BOTÃO */
+
+.btn-submit{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background: #ff4fa3;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+
+    transition: 0.3s;
+}
+
+
+.btn-submit:hover{
+
+    background: #ff1493;
+}
+
+
+/* LINKS */
+
+.form-links{
+
+    text-align: center;
+
+    margin-top: 22px;
+
+    color: #999;
+
+    font-size: 15px;
+}
+
+
+.form-links a{
+
+    color: #ff4fa3;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+.form-links a:hover{
+
+    text-decoration: underline;
+}
+
+
+/* MENSAGEM */
+
+.mensagem-status{
+
+    text-align: center;
+
+    margin-bottom: 15px;
+
+    font-size: 15px;
+}
+
+
+.mensagem-erro{
+
+    color: #ff1493;
+}
+
+
+.mensagem-sucesso{
+
+    color: #28a745;
+}
+
+
+/* ETAPAS */
+
+.etapas{
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+
+.etapa{
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #ffe6f2;
+
+    color: #ff4fa3;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-weight: bold;
+}
+
+
+.etapa.ativa{
+
+    background: #ff4fa3;
+
+    color: white;
+}
+
+
+.etapa.concluida{
+
+    background: #ff8fc7;
+
+    color: white;
+}
+
+
+/* LINHA */
+
+.etapa-linha{
+
+    flex: 1;
+
+    height: 3px;
+
+    background: #ffd6ea;
+
+    margin: 0 8px;
+
+    border-radius: 20px;
+}
+
+
+.etapa-linha.concluida{
+
+    background: #ff8fc7;
+}
+
+
+/* RESPONSIVO */
+
+@media(max-width: 600px){
+
+    .form-card{
+
+        padding: 25px;
+    }
+
+
+    .linha-dupla{
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .form-card h1{
+
+        font-size: 28px;
+    }
+
+}
+header{
+    width: 100%;
+    background: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img{
+    width: 120px; /* logo maior */
+}
+
+.logo h3{
+    color: rgb(253, 168, 195);
+    font-size: 45px;
+    font-weight: bold;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    background-color: #ff4fa3;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    padding: 18px 35px;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover{
+    background-color: #ff1493;
+}

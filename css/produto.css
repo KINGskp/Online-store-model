@@ -1,0 +1,412 @@
+
+
+body{
+    background: #fff7fb;
+    color: #444;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    width: 100%;
+    background: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo img{
+    width: 120px; /* logo maior */
+}
+
+.logo h3{
+    color: rgb(253, 168, 195);
+    font-size: 45px;
+    font-weight: bold;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    background-color: #ff4fa3;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    padding: 18px 35px;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover{
+    background-color: #ff1493;
+}
+
+.produto-container{
+
+    max-width: 800px;
+
+    margin: 140px auto 50px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 18px rgba(255, 105, 180, 0.15);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 25px;
+}
+.produto-img{
+
+    width: 320px;
+
+    height: 320px;
+
+    background: #ffe6f2;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+}
+
+
+.produto-img img{
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.voltar{
+
+    color: #ff4fa3;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 16px;
+}
+
+
+.voltar:hover{
+
+    color: #ff1493;
+}
+
+
+/* TÍTULO */
+
+.produto-info h1{
+
+    font-size: 38px;
+
+    color: #ff1493;
+
+    margin: 0;
+}
+
+
+/* DESCRIÇÃO */
+
+.descricao{
+
+    max-width: 600px;
+
+    line-height: 1.6;
+
+    font-size: 17px;
+
+    color: #666;
+}
+
+
+/* PREÇO */
+
+.preco{
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    color: #ff1493;
+}
+
+
+/* PARCELADO */
+
+.preco-parcelado{
+
+    color: #999;
+
+    font-size: 16px;
+}
+
+
+/* QUANTIDADE */
+
+.quantidade-wrapper{
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.quantidade-wrapper span{
+
+    color: #ff1493;
+
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+
+.quantidade{
+
+    display: flex;
+
+    align-items: center;
+
+    background: #ffe6f2;
+
+    border-radius: 15px;
+
+    padding: 5px 10px;
+}
+
+
+/* BOTÕES */
+
+.quantidade button{
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ff1493;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+
+.quantidade input{
+
+    width: 50px;
+
+    border: none;
+
+    background: transparent;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #ff1493;
+}
+
+
+/* BOTÕES PRINCIPAIS */
+
+.btns{
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 10px;
+}
+
+
+/* BOTÃO */
+
+.btn-carrinho,
+.btn-comprar{
+
+    padding: 14px 28px;
+
+    border-radius: 18px;
+
+    border: none;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* CARRINHO */
+
+.btn-carrinho{
+
+    background: #ffd6ea;
+
+    color: #ff1493;
+}
+
+
+.btn-carrinho:hover{
+
+    background: #ffb6d9;
+}
+
+
+/* COMPRAR */
+
+.btn-comprar{
+
+    background: #ff4fa3;
+
+    color: white;
+}
+
+
+.btn-comprar:hover{
+
+    background: #ff1493;
+}
+
+
+/* TOAST */
+
+.toast{
+
+    position: fixed;
+
+    bottom: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: #ff4fa3;
+
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 20px;
+
+    opacity: 0;
+
+    transition: 0.3s;
+}
+
+
+.toast.show{
+
+    opacity: 1;
+}
+
+
+/* RESPONSIVO */
+
+@media(max-width: 768px){
+
+    header{
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 20px;
+    }
+
+
+    .produto-container{
+
+        margin: 220px 15px 40px;
+    }
+
+
+    .produto-img{
+
+        width: 240px;
+
+        height: 240px;
+    }
+
+
+    .produto-info h1{
+
+        font-size: 30px;
+    }
+
+
+    nav{
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    nav a{
+
+        font-size: 16px;
+
+        padding: 10px 20px;
+    }
+
+}
