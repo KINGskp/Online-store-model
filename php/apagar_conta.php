@@ -18,7 +18,7 @@ $email = $_SESSION['usuario_email'];
 
 
 
-/* Apaga os itens das compras do cliente */
+
 
 $consulta = "
 DELETE FROM itens_venda
@@ -40,7 +40,7 @@ banco(
 
 
 
-/* Apaga as compras do cliente */
+
 
 $consulta = "
 DELETE FROM vendas
@@ -58,7 +58,7 @@ banco(
 
 
 
-/* Apaga o cadastro */
+
 
 $consulta = "
 DELETE FROM usuarios
@@ -76,13 +76,13 @@ banco(
 
 
 
-/* Encerra a sessão */
+
 
 session_destroy();
 
 
 
-/* Volta para o site */
+
 
 header("Location: ../index.html");
 

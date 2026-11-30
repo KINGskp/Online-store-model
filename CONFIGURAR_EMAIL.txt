@@ -1,0 +1,11 @@
+CONFIGURACAO DO E-MAIL
+
+Crie a pasta C:\xampp\config. Dentro dela, crie smtp.php com:
+
+<?php
+return [
+    'usuario' => 'seu-email@gmail.com',
+    'senha' => 'SUA_SENHA_DE_APLICATIVO'
+];
+
+Use uma senha de aplicativo do Google, nao a senha normal. O sistema usa smtp.gmail.com, porta 587 e STARTTLS. Mantenha esse arquivo fora de htdocs e nao compartilhe sua senha. O PHPMailer esta incluido em vendor.

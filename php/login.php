@@ -32,7 +32,7 @@ if (!password_verify($senha, $usuario['senha'])) {
 $_SESSION['logado'] = true;
 $_SESSION['usuario_email'] = $usuario['email'];
 
-header('Location: ../confirmar.php');
+header('Location: ../index.html');
 exit;
 
 ?>

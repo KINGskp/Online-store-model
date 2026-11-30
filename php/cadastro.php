@@ -2,85 +2,28 @@
 
 session_start();
 
-require_once "S.php";
-require_once "banco.php";
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header('Location: ../cadastro1.html');
+    exit;
+}
 
-extract($_POST);
-
-
-if (isset($salvar1)) {
+if (isset($_POST['salvar1'])) {
 
     $_SESSION['cadastro'] = [
-        'nome'      => $nome_completo,
-        'cpf'       => $cpf,
-        'cep'       => $cep,
-        'endereco'  => $endereco,
-        'bairro'    => $bairro,
-        'cidade'    => $cidade,
-        'estado'    => $estado
+        'nome'      => trim($_POST['nome_completo'] ?? ''),
+        'cpf'       => trim($_POST['cpf'] ?? ''),
+        'cep'       => trim($_POST['cep'] ?? ''),
+        'endereco'  => trim($_POST['endereco'] ?? ''),
+        'bairro'    => trim($_POST['bairro'] ?? ''),
+        'cidade'    => trim($_POST['cidade'] ?? ''),
+        'estado'    => trim($_POST['estado'] ?? '')
     ];
 
     header('Location: ../cadastro2.html');
     exit;
 }
 
-
-
-if (isset($salvar2)) {
-
-    $dados = $_SESSION['cadastro'];
-
-    $hash = password_hash($senha, PASSWORD_DEFAULT);
-
-    
-
-    $consulta = "SELECT * FROM usuarios WHERE email = '$email'";
-
-    $resultado = banco(
-        $server,
-        $user,
-        $password,
-        $db,
-        $consulta
-    );
-
-    if ($resultado->num_rows > 0) {
-        echo "Este e-mail já está cadastrado.";
-        exit;
-    }
-
-    
-
-    $consulta = "INSERT INTO usuarios
-    (nome, cpf, cep, endereco, bairro, cidade, estado, email, senha)
-    VALUES
-    (
-        '{$dados['nome']}',
-        '{$dados['cpf']}',
-        '{$dados['cep']}',
-        '{$dados['endereco']}',
-        '{$dados['bairro']}',
-        '{$dados['cidade']}',
-        '{$dados['estado']}',
-        '$email',
-        '$hash'
-    )";
-
-    banco(
-        $server,
-        $user,
-        $password,
-        $db,
-        $consulta
-    );
-
-    unset($_SESSION['cadastro']);
-
-    $_SESSION['logado'] = true;
-    $_SESSION['usuario_email'] = $email;
-
-    header('Location: ../confirmar.php');
-    exit;
-}
+header('Location: ../cadastro1.html');
+exit;
 
 ?>

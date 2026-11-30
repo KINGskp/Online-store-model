@@ -109,6 +109,7 @@ if (!isset($_SESSION['usuario_email'])) {
             <h2>Pedido Realizado!</h2>
             <p>Número da venda: <strong id="numero-venda"></strong></p>
             <p>Obrigado por comprar!</p>
+            <p id="aviso-email" style="display:none;"></p>
             <a href="index.html" class="btn-link">Voltar à loja</a>
         </div>
     </div>

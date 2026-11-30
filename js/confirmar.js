@@ -69,8 +69,6 @@ async function carregarConfirmacao() {
     const totalPedido = document.getElementById('total-pedido');
 
     const itens = CarrinhoStore.listar();
-
-    // carrinho vazio
     if (!itens || itens.length === 0) {
 
         window.location.href = 'index.html';
@@ -84,19 +82,15 @@ async function carregarConfirmacao() {
         const response = await fetch('php/sessao.php');
 
         const dados = await response.json();
-
-        // verifica login
         if (!dados.logado) {
 
             const loginUrl = new URL(
                 'login.html',
                 window.location.href
             );
-
-            // TROQUEI AQUI
             loginUrl.searchParams.set(
                 'returnUrl',
-                'finalizar-compra.php'
+                'confirmar.php'
             );
 
             window.location.href =
@@ -105,8 +99,6 @@ async function carregarConfirmacao() {
             return;
 
         }
-
-        // dados usuário
         if (dadosUsuario) {
 
             dadosUsuario.innerHTML = `
@@ -125,23 +117,19 @@ async function carregarConfirmacao() {
 
     } catch (erro) {
 
-        console.error(erro);
-
-        window.location.href = 'login.html';
-
+        console.error('Falha ao carregar os dados da sessão:', erro);
+        if (dadosUsuario) {
+            dadosUsuario.innerHTML = '<p>Não foi possível carregar seus dados. Atualize a página ou entre novamente na sua conta.</p>';
+        }
         return;
 
     }
-
-    // mostra itens
     if (itensPedido) {
 
         itensPedido.innerHTML =
             montarItens(itens);
 
     }
-
-    // subtotal
     const subtotal = itens.reduce((soma, item) => {
         return soma + (item.preco * item.qtd);
     }, 0);
@@ -149,8 +137,6 @@ async function carregarConfirmacao() {
     const frete = subtotal >= 150 ? 0 : 15;
 
     const total = subtotal + frete;
-
-    // mostra total
     if (totalPedido) {
 
         totalPedido.textContent =
@@ -165,8 +151,6 @@ async function confirmarCompra() {
     const pagamento = 'pix';
 
     const itens = CarrinhoStore.listar();
-
-    // carrinho vazio
     if (!itens || itens.length === 0) {
 
         alert('Carrinho vazio.');
@@ -220,8 +204,6 @@ async function confirmarCompra() {
 
         const resultado =
             await resposta.json();
-
-        // erro
         if (!resultado.sucesso) {
 
             alert(
@@ -232,11 +214,18 @@ async function confirmarCompra() {
             return;
 
         }
-
-        // limpa carrinho
         CarrinhoStore.limpar();
 
-        // número venda
+        if (resultado.mensagem_email) {
+            const avisoEmail = document.getElementById('aviso-email');
+            if (avisoEmail) {
+                avisoEmail.textContent = resultado.mensagem_email;
+                avisoEmail.style.display = 'block';
+            } else if (resultado.email_enviado) {
+                alert(resultado.mensagem_email);
+            }
+        }
+
         const numeroVenda =
             document.getElementById(
                 'numero-venda'
@@ -248,8 +237,6 @@ async function confirmarCompra() {
                 resultado.numero_venda;
 
         }
-
-        // modal sucesso
         const modal =
             document.getElementById(
                 'modal-sucesso'

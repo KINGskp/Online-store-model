@@ -31,7 +31,7 @@ header{
 }
 
 .logo img{
-    width: 120px; /* logo maior */
+    width: 120px; 
 }
 
 .logo h3{
@@ -133,7 +133,7 @@ nav a:hover{
 }
 
 
-/* TÍTULO */
+
 
 .produto-info h1{
 
@@ -145,7 +145,7 @@ nav a:hover{
 }
 
 
-/* DESCRIÇÃO */
+
 
 .descricao{
 
@@ -159,7 +159,7 @@ nav a:hover{
 }
 
 
-/* PREÇO */
+
 
 .preco{
 
@@ -171,7 +171,7 @@ nav a:hover{
 }
 
 
-/* PARCELADO */
+
 
 .preco-parcelado{
 
@@ -181,7 +181,7 @@ nav a:hover{
 }
 
 
-/* QUANTIDADE */
+
 
 .quantidade-wrapper{
 
@@ -219,7 +219,7 @@ nav a:hover{
 }
 
 
-/* BOTÕES */
+
 
 .quantidade button{
 
@@ -259,7 +259,7 @@ nav a:hover{
 }
 
 
-/* BOTÕES PRINCIPAIS */
+
 
 .btns{
 
@@ -275,7 +275,7 @@ nav a:hover{
 }
 
 
-/* BOTÃO */
+
 
 .btn-carrinho,
 .btn-comprar{
@@ -296,7 +296,7 @@ nav a:hover{
 }
 
 
-/* CARRINHO */
+
 
 .btn-carrinho{
 
@@ -312,7 +312,7 @@ nav a:hover{
 }
 
 
-/* COMPRAR */
+
 
 .btn-comprar{
 
@@ -328,7 +328,7 @@ nav a:hover{
 }
 
 
-/* TOAST */
+
 
 .toast{
 
@@ -360,7 +360,7 @@ nav a:hover{
 }
 
 
-/* RESPONSIVO */
+
 
 @media(max-width: 768px){
 
