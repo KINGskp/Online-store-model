@@ -46,8 +46,7 @@ if (!isset($_SESSION['usuario_email'])) {
 
         <a href="index.html">Home</a>
 
-        <a href="login.html">Conta</a>
-
+        <a href="login.html" id="link-conta">Conta</a>
         <a href="carrinho.html" class="cart-link">
 
             <i class="ri-shopping-cart-2-fill"></i>
@@ -117,5 +116,7 @@ if (!isset($_SESSION['usuario_email'])) {
 
 <script src="js/carrinho-store.js"></script>
 <script src="js/confirmar.js"></script>
+<script src="js/main.js"></script>
+
 </body>
 </html>

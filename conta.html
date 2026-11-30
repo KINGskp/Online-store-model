@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Conta - Lírios K.H</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+
+    <link rel="stylesheet" href="css/conta.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <a href="index.html">
+            <img src="imgs/logo.jpeg" alt="Logo">
+        </a>
+
+        <h3>Lírios K.H</h3>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="conta.html">Conta</a>
+
+        <a href="carrinho.html" class="cart-link">
+
+            <i class="ri-shopping-cart-2-fill"></i>
+
+            <span class="cart-count" id="cart-count">0</span>
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+<main class="conta-container">
+
+    <div class="conta-card">
+
+        <div class="titulo">
+
+            <i class="ri-user-heart-line"></i>
+
+            <h1>Minha Conta</h1>
+
+        </div>
+
+        <p class="subtitulo">
+            Confira seus dados cadastrados 💗
+        </p>
+
+
+        <section class="secao">
+
+            <h2>
+                <i class="ri-user-line"></i>
+                Dados pessoais
+            </h2>
+
+            <div class="dados">
+
+                <div class="campo">
+
+                    <span>Nome</span>
+
+                    <strong id="nome"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>E-mail</span>
+
+                    <strong id="email"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>CPF</span>
+
+                    <strong id="cpf"></strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="secao">
+
+            <h2>
+                <i class="ri-map-pin-line"></i>
+                Endereço
+            </h2>
+
+            <div class="dados">
+
+                <div class="campo">
+
+                    <span>CEP</span>
+
+                    <strong id="cep"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>Endereço</span>
+
+                    <strong id="endereco"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>Bairro</span>
+
+                    <strong id="bairro"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>Cidade</span>
+
+                    <strong id="cidade"></strong>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <span>Estado</span>
+
+                    <strong id="estado"></strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="acoes">
+
+            <a href="php/logout.php" class="btn-sair">
+
+                <i class="ri-logout-box-line"></i>
+
+                Sair da conta
+
+            </a>
+
+
+            <form action="php/apagar_conta.php" method="POST"
+                  onsubmit="return confirm('Tem certeza que deseja apagar sua conta? Esta ação não poderá ser desfeita.');">
+
+                <button type="submit" class="btn-apagar">
+
+                    <i class="ri-delete-bin-line"></i>
+
+                    Apagar minha conta
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+</main>
+
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

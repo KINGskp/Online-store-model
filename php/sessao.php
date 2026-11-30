@@ -47,7 +47,13 @@ $usuario = $resultado->fetch_assoc();
 echo json_encode([
     'logado' => true,
     'email' => $usuario['email'],
-    'nome' => $usuario['nome']
+    'nome' => $usuario['nome'],
+    'cpf' => $usuario['cpf'],
+    'cep' => $usuario['cep'],
+    'endereco' => $usuario['endereco'],
+    'bairro' => $usuario['bairro'],
+    'cidade' => $usuario['cidade'],
+    'estado' => $usuario['estado']
 ]);
 
 exit;

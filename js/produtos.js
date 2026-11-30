@@ -36,8 +36,43 @@ const produtos = {
             img: 'imgs/flores/n3.jpg',
 
             desc: 'Lírio branco clássico.'
-        }
+        },
 
+         {
+            id: 'n4',
+
+            nome: 'Lírio do Vale',
+
+            preco: 55.00,
+
+            img: 'imgs/flores/n4.jpeg',
+
+            desc: 'Lírio do Vale, venenoso!!!'
+        },
+
+         {
+            id: 'n6',
+
+            nome: 'Lírio vermelho',
+
+            preco: 60.00,
+
+            img: 'imgs/flores/n6.jpeg',
+
+            desc: 'Lírio vermelho.'
+        },
+
+         {
+            id: 'n5',
+
+            nome: 'Lírio copo de leite',
+
+            preco: 50.00,
+
+            img: 'imgs/flores/n5.jpeg',
+
+            desc: 'Lírio copo de leite branco.'
+        }
     ]
 };
 

@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
 
     <meta charset="UTF-8">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Lirios K.H</title>
+    <title>Lírios K.H</title>
 
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 
@@ -18,66 +19,148 @@
 
 <body>
 
-
 <header>
 
     <div class="logo">
 
         <a href="index.html">
-
-            <img src="imgs\logo.jpeg" alt="Logo">
-
+            <img src="imgs/logo.jpeg" alt="Logo">
         </a>
 
         <h3>Lírios K.H</h3>
 
     </div>
 
-
     <nav>
 
         <a href="index.html">Home</a>
-    
-        </a>
 
     </nav>
 
 </header>
 
+
 <div class="form-container">
+
     <div class="form-card">
-        <h1><i class="ri-lock-line"></i> Entrar</h1>
-        <p class="form-sub">Acesse sua conta para continuar</p>
+
+        <h1>
+            <i class="ri-lock-line"></i> Entrar
+        </h1>
+
+        <p class="form-sub">
+
+        </p>
 
         <div id="mensagem-status" class="mensagem-status"></div>
 
+
         <form action="php/login.php" method="POST">
-            <input type="hidden" id="returnUrl" name="returnUrl" value="">
+
+            <input
+                type="hidden"
+                id="returnUrl"
+                name="returnUrl"
+                value=""
+            >
+
 
             <div class="campo">
-                <label for="email">E-mail</label>
-                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                <label for="email">
+                    E-mail
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="seu@email.com"
+                    required
+                >
+
             </div>
 
+
             <div class="campo">
-                <label for="senha">Senha</label>
+
+                <label for="senha">
+                    Senha
+                </label>
+
                 <div class="input-senha">
-                    <input type="password" id="senha" name="senha" placeholder="Sua senha" minlength="6" required>
-                    <button type="button" data-toggle-senha data-target="senha">Mostrar</button>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Sua senha"
+                        minlength="6"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        data-toggle-senha
+                        data-target="senha"
+                    >
+                        Mostrar
+                    </button>
+
                 </div>
+
             </div>
 
-            <button type="submit" name="acessar" class="btn-submit">
-                <i class="ri-login-box-line"></i> Entrar
+
+            <button
+                type="submit"
+                name="acessar"
+                class="btn-submit"
+            >
+
+                <i class="ri-login-box-line"></i>
+                Entrar
+
             </button>
+
         </form>
 
+
         <div class="form-links">
-            <p>Não tem conta? <a href="cadastro1.html">Cadastrar</a></p>
+
+            <p>
+                Não tem conta?
+                <a href="cadastro1.html">Cadastrar</a>
+            </p>
+
         </div>
+
     </div>
+
 </div>
 
+<script>
+
+const parametros = new URLSearchParams(window.location.search);
+
+if (parametros.get("erro") === "nao_cadastrado") {
+
+    const mensagem = document.getElementById("mensagem-status");
+
+    if (mensagem) {
+
+        mensagem.textContent =
+            "💗 Esse e-mail não está cadastrado.";
+
+    }
+
+}
+
+</script>
+
+
 <script src="js/forms.js"></script>
+
 </body>
+
 </html>
